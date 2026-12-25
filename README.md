@@ -1,6 +1,6 @@
 ## Hey, I'm Jônatas 👋
 
-I've spent 14+ years building software — starting with freelance web and mobile projects, shipping B2B products and APIs in Ruby and Ruby on Rails, and evolving into large-scale native mobile engineering.
+I've spent couple of years building software starting with web and mobile projects, shipping B2B products and APIs in Ruby and Ruby on Rails, and evolving into large-scale native mobile engineering.
 
 ### 🚀 Things I've built & scaled
 - Grew an iOS engineering org from **hire #1 to 100+ engineers** and **300+ modular packages**
@@ -15,13 +15,8 @@ I've spent 14+ years building software — starting with freelance web and mobil
 - **Reusable agent skills** that encode architecture guidelines and team conventions into specialized coding agents
 - **Build & release automation** — leaner CLI workflows and resilient pipelines for iOS distribution
 
-### 🧰 Stack
-- **Mobile:** `Swift` · `SwiftUI` · `UIKit` · `Objective-C` · `SPM` · `Kotlin Multiplatform` · `React Native`
-- **Backend & Data:** `Ruby` · `Ruby on Rails` · `REST APIs` · `SQL` · `Java` · `Kotlin`
-- **CI/CD & DevEx:** `Mobile CI/CD stacks` · `Build systems` · `Automated app distribution` · `CLI tooling`
-
 ### 💬 Always happy to talk about
-Modular architecture at scale, legacy-to-SwiftUI migrations, cross-platform core sharing with KMP, mobile CI/CD pipelines, engineering mentorship, and making AI coding agents reliable inside mature codebases.
+Modular architecture at scale, cross-platform core sharing, mobile CI/CD pipelines, engineering mentorship, and making AI coding agents reliable inside mature codebases.
 
 ### 🚴 Beyond the terminal
 Time trial cycling — dialing in aero positions, chasing watts, and obsessing over drivetrain efficiency.
